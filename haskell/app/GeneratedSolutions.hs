@@ -10,6 +10,12 @@ import qualified Year2019.Day08
 import qualified Year2020.Day01
 import qualified Year2020.Day02
 import qualified Year2020.Day03
+import qualified Year2020.Day04
+import qualified Year2020.Day05
+import qualified Year2020.Day06
+import qualified Year2020.Day07
+import qualified Year2020.Day08
+import qualified Year2020.Day09
 import qualified Year2024.Day01
 import qualified Year2024.Day02
 import qualified Year2024.Day04
@@ -30,6 +36,12 @@ solutionMap =
       ((2020, 1), (Year2020.Day01.part1, Year2020.Day01.part2)),
       ((2020, 2), (Year2020.Day02.part1, Year2020.Day02.part2)),
       ((2020, 3), (Year2020.Day03.part1, Year2020.Day03.part2)),
+      ((2020, 4), (Year2020.Day04.part1, Year2020.Day04.part2)),
+      ((2020, 5), (Year2020.Day05.part1, Year2020.Day05.part2)),
+      ((2020, 6), (Year2020.Day06.part1, Year2020.Day06.part2)),
+      ((2020, 7), (Year2020.Day07.part1, Year2020.Day07.part2)),
+      ((2020, 8), (Year2020.Day08.part1, Year2020.Day08.part2)),
+      ((2020, 9), (Year2020.Day09.part1, Year2020.Day09.part2)),
       ((2024, 1), (Year2024.Day01.part1, Year2024.Day01.part2)),
       ((2024, 2), (Year2024.Day02.part1, Year2024.Day02.part2)),
       ((2024, 4), (Year2024.Day04.part1, Year2024.Day04.part2)),
