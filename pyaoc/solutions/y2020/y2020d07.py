@@ -25,8 +25,6 @@ def part2(input_str: str) -> str:
     c = count(start, graph) - 1
     return str(c)
 
-    # 6007 is too high
-
 
 @dataclass(frozen=True)
 class Bag:
