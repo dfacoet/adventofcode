@@ -41,4 +41,4 @@ To start working on a puzzle, use
 This downloads the puzzle input if necessary, and creates a template following the conventions of
 the language subproject.
 
-Supported languages: Python, Rust.
+Supported languages: Python, Rust, Haskell.

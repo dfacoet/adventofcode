@@ -49,6 +49,7 @@ library
 executable haskell-exe
   main-is: Main.hs
   other-modules:
+      GeneratedSolutions
       Paths_haskell
   autogen-modules:
       Paths_haskell

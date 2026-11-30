@@ -5,6 +5,7 @@ use chrono_tz::America::New_York;
 use clap::{Parser, Subcommand};
 use regex::Regex;
 
+mod haskell;
 mod run;
 mod templates;
 
@@ -357,6 +358,9 @@ fn create_template(
     year: &i32,
     day: &u32,
 ) -> Result<(), Box<dyn std::error::Error>> {
+    if matches!(language, Language::Haskell) {
+        haskell::validate_date(*year, *day)?;
+    }
     write_input_file(year, day); // TODO: check silently
     match language {
         Language::Haskell => create_haskell_template(year, day),
@@ -435,20 +439,5 @@ fn create_python_template(year: &i32, day: &u32) -> Result<(), Box<dyn std::erro
 }
 
 fn create_haskell_template(year: &i32, day: &u32) -> Result<(), Box<dyn std::error::Error>> {
-    let new_module_path_str = format!("haskell/src/Year{year}/Day{:02}.hs", day);
-    let new_module_path = std::path::Path::new(&new_module_path_str);
-
-    fs::create_dir_all(new_module_path.parent().unwrap())?;
-    match fs::File::create_new(new_module_path) {
-        Ok(mut file) => file.write_all(templates::haskell_template(year, day).as_bytes())?,
-        Err(e) => return Err(Box::new(e)),
-    }
-
-    println!("Haskell template created. Remember to add the solution module"); // TODO: automate
-    println!(
-        "(({year}, {day}), (Year{year}.Day{:02}.part1, Year{year}.Day{:02}.part2))",
-        day, day
-    );
-    println!("to the lookup table in Main.solutionMap");
-    Ok(())
+    haskell::create_template(std::path::Path::new("haskell"), *year, *day)
 }
