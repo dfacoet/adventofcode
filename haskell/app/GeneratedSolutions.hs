@@ -17,6 +17,7 @@ import qualified Year2020.Day07
 import qualified Year2020.Day08
 import qualified Year2020.Day09
 import qualified Year2020.Day10
+import qualified Year2020.Day11
 import qualified Year2024.Day01
 import qualified Year2024.Day02
 import qualified Year2024.Day04
@@ -44,6 +45,7 @@ solutionMap =
       ((2020, 8), (Year2020.Day08.part1, Year2020.Day08.part2)),
       ((2020, 9), (Year2020.Day09.part1, Year2020.Day09.part2)),
       ((2020, 10), (Year2020.Day10.part1, Year2020.Day10.part2)),
+      ((2020, 11), (Year2020.Day11.part1, Year2020.Day11.part2)),
       ((2024, 1), (Year2024.Day01.part1, Year2024.Day01.part2)),
       ((2024, 2), (Year2024.Day02.part1, Year2024.Day02.part2)),
       ((2024, 4), (Year2024.Day04.part1, Year2024.Day04.part2)),
