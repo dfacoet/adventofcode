@@ -1,6 +1,7 @@
 module Year2020.Day17 (part1, part2) where
 
 import qualified Data.Set
+import Lib.Parsing (readGrid)
 
 part1 :: String -> String
 -- part1 = show . length . (!! 6) . iterate step . parseInput
@@ -11,9 +12,6 @@ part2 = show . solve 4 . parseInput
 
 -- All [Int] must have the same length (space dimension), but using lists allows writing more generic functions
 type Cubes = Data.Set.Set [Int]
-
-readGrid :: String -> [(Int, Int, Char)]
-readGrid s = [(i, j, c) | (i, row) <- zip [0 ..] (lines s), (j, c) <- zip [0 ..] row]
 
 parseInput :: String -> Cubes
 parseInput s = Data.Set.fromList $ map (\(i, j, _) -> [i, j]) $ filter (\(_, _, c) -> c == '#') (readGrid s)

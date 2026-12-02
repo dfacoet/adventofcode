@@ -3,6 +3,7 @@
 module Year2020.Day11 (part1, part2) where
 
 import qualified Data.Set
+import Lib.Parsing (readGrid)
 
 part1 :: String -> String
 part1 s =
@@ -21,20 +22,14 @@ type Seats = (Data.Set.Set (Int, Int), Data.Set.Set (Int, Int)) -- (free, occupi
 parseInputOne :: String -> Seats
 parseInputOne s =
   foldl
-    ( \acc (i, jrow) ->
-        acc
-          <> foldl
-            ( \(f, o) (j, c) -> case c of
-                'L' -> (Data.Set.insert (i, j) f, o)
-                '#' -> (f, Data.Set.insert (i, j) o)
-                '.' -> (f, o)
-                _ -> error "Invalid input"
-            )
-            (Data.Set.empty, Data.Set.empty)
-            jrow
+    ( \(f, o) (i, j, c) -> case c of
+        'L' -> (Data.Set.insert (i, j) f, o)
+        '#' -> (f, Data.Set.insert (i, j) o)
+        '.' -> (f, o)
+        _ -> error "Invalid input"
     )
     (Data.Set.empty, Data.Set.empty)
-    (zip [0 ..] (map (zip [0 ..]) (lines s)))
+    (readGrid s)
 
 -- Returns new state and number of changes. Takes the same type to allow easy iteration
 -- probably cleaner as a monad
