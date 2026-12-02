@@ -22,8 +22,11 @@ import qualified Year2020.Day12
 import qualified Year2020.Day13
 import qualified Year2020.Day14
 import qualified Year2020.Day15
+<<<<<<< HEAD
 import qualified Year2020.Day16
 import qualified Year2020.Day17
+=======
+>>>>>>> ddc4155 (Haskell 2020-15)
 import qualified Year2024.Day01
 import qualified Year2024.Day02
 import qualified Year2024.Day04
@@ -56,8 +59,11 @@ solutionMap =
       ((2020, 13), (Year2020.Day13.part1, Year2020.Day13.part2)),
       ((2020, 14), (Year2020.Day14.part1, Year2020.Day14.part2)),
       ((2020, 15), (Year2020.Day15.part1, Year2020.Day15.part2)),
+<<<<<<< HEAD
       ((2020, 16), (Year2020.Day16.part1, Year2020.Day16.part2)),
       ((2020, 17), (Year2020.Day17.part1, Year2020.Day17.part2)),
+=======
+>>>>>>> ddc4155 (Haskell 2020-15)
       ((2024, 1), (Year2024.Day01.part1, Year2024.Day01.part2)),
       ((2024, 2), (Year2024.Day02.part1, Year2024.Day02.part2)),
       ((2024, 4), (Year2024.Day04.part1, Year2024.Day02.part2)),
