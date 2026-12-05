@@ -21,6 +21,7 @@ source-repository head
 
 library
   exposed-modules:
+      Lib.Combinations
       Lib.Counter
       Lib.List
       Lib.Parsing
