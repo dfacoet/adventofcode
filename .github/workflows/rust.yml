@@ -1,6 +1,12 @@
 name: Rust
 
-on: [push, pull_request]
+on:
+  pull_request:
+    paths:
+      - "rust/**"
+      - "Cargo.toml"
+      - "Cargo.lock"
+      - ".github/workflows/rust.yml"
 
 env:
   CARGO_TERM_COLOR: always

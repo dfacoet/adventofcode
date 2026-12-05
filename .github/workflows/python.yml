@@ -1,5 +1,11 @@
 name: Python
-on: [push, pull_request]
+on:
+  pull_request:
+    paths:
+      - "pyaoc/**"
+      - "pyproject.toml"
+      - "uv.lock"
+      - ".github/workflows/python.yml"
 
 jobs:
   lint_and_format:
