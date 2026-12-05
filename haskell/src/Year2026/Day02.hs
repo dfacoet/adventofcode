@@ -38,6 +38,7 @@ maxDist :: String -> Int
 -- The optimal strategy is to sort the program in "rvbgyo" order (stay on the same color if possible, if not go
 -- to the next furthest). Staying on the same color adds 6, moving to next color adds 5=(6-1), if a color is
 -- missing, skipping to the next adds 4=(6-1-1) etc, i.e. missing colors don't matter as long as there's at least one 'o'.
-maxDist s = if 'o' `elem` s
+maxDist s =
+  if 'o' `elem` s
     then 6 * length s - 5
     else error "Not supported"

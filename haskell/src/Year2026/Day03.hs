@@ -12,7 +12,7 @@ part2 = show . countSquares allSquares . parseInput
 type Forest = Data.Set.Set (Int, Int)
 
 parseInput :: String -> Forest
-parseInput s = Data.Set.fromList $ map (\(i,j,_)-> (i,j)) $ filter (\(_,_,c) -> c=='#') (readGrid s)
+parseInput s = Data.Set.fromList $ map (\(i, j, _) -> (i, j)) $ filter (\(_, _, c) -> c == '#') (readGrid s)
 
 countSquares :: (Forest -> (Int, Int) -> [Data.Set.Set (Int, Int)]) -> Forest -> Int
 countSquares candidates forest =
@@ -30,8 +30,8 @@ orthSquares forest (i, j) = [Data.Set.fromList [(i + d, j), (i, j + d), (i + d, 
 allSquares :: Forest -> (Int, Int) -> [Data.Set.Set (Int, Int)]
 allSquares forest (i, j) =
   [ Data.Set.fromList [(i + dx, j + dy), (i + dx + dy, j + dy - dx), (i + dy, j - dx)]
-  | dx <- [0 .. min (xmax - i) j],
-    dy <- [1 .. min (xmax - i - dx) (ymax - j)]
+    | dx <- [0 .. min (xmax - i) j],
+      dy <- [1 .. min (xmax - i - dx) (ymax - j)]
   ]
   where
     xmax = (Data.Set.findMax . Data.Set.map fst) forest

@@ -33,6 +33,8 @@ import qualified Year2024.Day25
 import qualified Year2026.Day01
 import qualified Year2026.Day02
 import qualified Year2026.Day03
+import qualified Year2026.Day04
+import qualified Year2026.Day05
 
 type SolutionFn = String -> String
 
@@ -69,5 +71,7 @@ solutionMap =
       ((2024, 25), (Year2024.Day25.part1, Year2024.Day25.part2)),
       ((2026, 1), (Year2026.Day01.part1, Year2026.Day01.part2)),
       ((2026, 2), (Year2026.Day02.part1, Year2026.Day02.part2)),
-      ((2026, 3), (Year2026.Day03.part1, Year2026.Day03.part2))
+      ((2026, 3), (Year2026.Day03.part1, Year2026.Day03.part2)),
+      ((2026, 4), (Year2026.Day04.part1, Year2026.Day04.part2)),
+      ((2026, 5), (Year2026.Day05.part1, Year2026.Day05.part2))
     ]

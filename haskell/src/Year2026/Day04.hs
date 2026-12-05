@@ -14,7 +14,7 @@ minPeriod :: String -> Int
 minPeriod s = head $ filter (`isPeriod` s) [1 ..]
 
 isPeriod :: Int -> String -> Bool
-isPeriod n s = all (\ss ->  countColors (takeEveryN n ss) <= 1) (Data.List.tails s)
+isPeriod n s = all (\ss -> countColors (takeEveryN n ss) <= 1) (Data.List.tails s)
 
 countColors :: String -> Int
 countColors = length . Data.Set.delete '?' . Data.Set.fromList
