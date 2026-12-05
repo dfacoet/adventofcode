@@ -7,6 +7,23 @@ import qualified Year2019.Day01
 import qualified Year2019.Day02
 import qualified Year2019.Day04
 import qualified Year2019.Day08
+import qualified Year2020.Day01
+import qualified Year2020.Day02
+import qualified Year2020.Day03
+import qualified Year2020.Day04
+import qualified Year2020.Day05
+import qualified Year2020.Day06
+import qualified Year2020.Day07
+import qualified Year2020.Day08
+import qualified Year2020.Day09
+import qualified Year2020.Day10
+import qualified Year2020.Day11
+import qualified Year2020.Day12
+import qualified Year2020.Day13
+import qualified Year2020.Day14
+import qualified Year2020.Day15
+import qualified Year2020.Day16
+import qualified Year2020.Day17
 import qualified Year2024.Day01
 import qualified Year2024.Day02
 import qualified Year2024.Day04
@@ -24,9 +41,26 @@ solutionMap =
       ((2019, 2), (Year2019.Day02.part1, Year2019.Day02.part2)),
       ((2019, 4), (Year2019.Day04.part1, Year2019.Day04.part2)),
       ((2019, 8), (Year2019.Day08.part1, Year2019.Day08.part2)),
+      ((2020, 1), (Year2020.Day01.part1, Year2020.Day01.part2)),
+      ((2020, 2), (Year2020.Day02.part1, Year2020.Day02.part2)),
+      ((2020, 3), (Year2020.Day03.part1, Year2020.Day03.part2)),
+      ((2020, 4), (Year2020.Day04.part1, Year2020.Day04.part2)),
+      ((2020, 5), (Year2020.Day05.part1, Year2020.Day05.part2)),
+      ((2020, 6), (Year2020.Day06.part1, Year2020.Day06.part2)),
+      ((2020, 7), (Year2020.Day07.part1, Year2020.Day07.part2)),
+      ((2020, 8), (Year2020.Day08.part1, Year2020.Day08.part2)),
+      ((2020, 9), (Year2020.Day09.part1, Year2020.Day09.part2)),
+      ((2020, 10), (Year2020.Day10.part1, Year2020.Day10.part2)),
+      ((2020, 11), (Year2020.Day11.part1, Year2020.Day11.part2)),
+      ((2020, 12), (Year2020.Day12.part1, Year2020.Day12.part2)),
+      ((2020, 13), (Year2020.Day13.part1, Year2020.Day13.part2)),
+      ((2020, 14), (Year2020.Day14.part1, Year2020.Day14.part2)),
+      ((2020, 15), (Year2020.Day15.part1, Year2020.Day15.part2)),
+      ((2020, 16), (Year2020.Day16.part1, Year2020.Day16.part2)),
+      ((2020, 17), (Year2020.Day17.part1, Year2020.Day17.part2)),
       ((2024, 1), (Year2024.Day01.part1, Year2024.Day01.part2)),
       ((2024, 2), (Year2024.Day02.part1, Year2024.Day02.part2)),
-      ((2024, 4), (Year2024.Day04.part1, Year2024.Day04.part2)),
+      ((2024, 4), (Year2024.Day04.part1, Year2024.Day02.part2)),
       ((2024, 7), (Year2024.Day07.part1, Year2024.Day07.part2)),
       ((2024, 22), (Year2024.Day22.part1, Year2024.Day22.part2)),
       ((2024, 25), (Year2024.Day25.part1, Year2024.Day25.part2))
