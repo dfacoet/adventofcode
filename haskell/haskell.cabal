@@ -58,6 +58,7 @@ library
       Year2026.Day03
       Year2026.Day04
       Year2026.Day05
+      Year2026.Day06
   other-modules:
       Paths_haskell
   autogen-modules:
