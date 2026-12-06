@@ -47,6 +47,7 @@ library
       Year2020.Day15
       Year2020.Day16
       Year2020.Day17
+      Year2020.Day18
       Year2024.Day01
       Year2024.Day02
       Year2024.Day04
@@ -63,6 +64,7 @@ library
   build-depends:
       base >=4.7 && <5
     , containers
+    , parsec
     , split >=0.2
   default-language: Haskell2010
 
@@ -80,6 +82,7 @@ executable haskell-exe
       base >=4.7 && <5
     , containers
     , haskell
+    , parsec
     , split >=0.2
   default-language: Haskell2010
 
@@ -97,5 +100,6 @@ test-suite haskell-test
       base >=4.7 && <5
     , containers
     , haskell
+    , parsec
     , split >=0.2
   default-language: Haskell2010
