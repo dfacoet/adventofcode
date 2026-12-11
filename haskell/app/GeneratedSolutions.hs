@@ -30,6 +30,16 @@ import qualified Year2024.Day04
 import qualified Year2024.Day07
 import qualified Year2024.Day22
 import qualified Year2024.Day25
+import qualified Year2026.Day01
+import qualified Year2026.Day02
+import qualified Year2026.Day03
+import qualified Year2026.Day04
+import qualified Year2026.Day05
+import qualified Year2026.Day06
+import qualified Year2026.Day07
+import qualified Year2026.Day08
+import qualified Year2026.Day10
+import qualified Year2026.Day11
 
 type SolutionFn = String -> String
 
@@ -60,8 +70,18 @@ solutionMap =
       ((2020, 17), (Year2020.Day17.part1, Year2020.Day17.part2)),
       ((2024, 1), (Year2024.Day01.part1, Year2024.Day01.part2)),
       ((2024, 2), (Year2024.Day02.part1, Year2024.Day02.part2)),
-      ((2024, 4), (Year2024.Day04.part1, Year2024.Day02.part2)),
+      ((2024, 4), (Year2024.Day04.part1, Year2024.Day04.part2)),
       ((2024, 7), (Year2024.Day07.part1, Year2024.Day07.part2)),
       ((2024, 22), (Year2024.Day22.part1, Year2024.Day22.part2)),
-      ((2024, 25), (Year2024.Day25.part1, Year2024.Day25.part2))
+      ((2024, 25), (Year2024.Day25.part1, Year2024.Day25.part2)),
+      ((2026, 1), (Year2026.Day01.part1, Year2026.Day01.part2)),
+      ((2026, 2), (Year2026.Day02.part1, Year2026.Day02.part2)),
+      ((2026, 3), (Year2026.Day03.part1, Year2026.Day03.part2)),
+      ((2026, 4), (Year2026.Day04.part1, Year2026.Day04.part2)),
+      ((2026, 5), (Year2026.Day05.part1, Year2026.Day05.part2)),
+      ((2026, 6), (Year2026.Day06.part1, Year2026.Day06.part2)),
+      ((2026, 7), (Year2026.Day07.part1, Year2026.Day07.part2)),
+      ((2026, 8), (Year2026.Day08.part1, Year2026.Day08.part2)),
+      ((2026, 10), (Year2026.Day10.part1, Year2026.Day10.part2)),
+      ((2026, 11), (Year2026.Day11.part1, Year2026.Day11.part2))
     ]
